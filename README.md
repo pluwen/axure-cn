@@ -33,16 +33,15 @@
 * 先打开一次 Axure，再关掉
 * 点击下载对应版本的汉化包 [Axure_CN_11.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_11.zip)
 * 解压得到「lang」文件夹，按 Ctrl+C 复制
-* 进入 Axure 安装目录
-  * ``c://Program Files/Axure/Axure RP 11/``（64位系统）
-  * ``c://Program Files (x86)/Axure/Axure RP 11/``（32位系统）
+* 进入 Axure 安装目录（RP 11 为 64 位程序，需 64 位系统）
+  * ``C:\Program Files\Axure\Axure RP 11\``
 * 按 Ctrl+V 将「lang」文件夹粘贴到当前文件夹
 
 ## Axure 10 汉化包使用方法
 
 ### macOS
 
-* 从[官网](https://axure.cachefly.net/AxureRP-Setup.dmg)下载安装最新版的 Axure RP 10 并安装
+* 从[官网](https://axure.cachefly.net/versions/10-0/AxureRP-Setup-3929.dmg)下载安装最新版的 Axure RP 10 并安装（Apple 芯片请下载 [ARM 版](https://axure.cachefly.net/versions/10-0/AxureRP-Setup-arm64-3929.dmg)）
 * 先打开一次 Axure，再关掉
 * 点击下载对应版本的汉化包 [Axure_CN_10.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_10.zip)
 * 解压得到「lang」文件夹，按 ⌘+C 拷贝
@@ -53,20 +52,19 @@
 
 ### Windows
 
-* 从[官网](https://axure.cachefly.net/AxureRP-Setup.exe)下载安装最新版的 Axure RP 10 并安装
+* 从[官网](https://axure.cachefly.net/versions/10-0/AxureRP-Setup-3929.exe)下载安装最新版的 Axure RP 10 并安装
 * 先打开一次 Axure，再关掉
 * 点击下载对应版本的汉化包 [Axure_CN_10.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_10.zip)
 * 解压得到「lang」文件夹，按 Ctrl+C 复制
-* 进入 Axure 安装目录
-  * ``c://Program Files/Axure/Axure RP 10/``（64位系统）
-  * ``c://Program Files (x86)/Axure/Axure RP 10/``（32位系统）
+* 进入 Axure 安装目录（RP 10 为 64 位程序，需 64 位系统）
+  * ``C:\Program Files\Axure\Axure RP 10\``
 * 按 Ctrl+V 将「lang」文件夹粘贴到当前文件夹
 
 ## Axure 9 汉化包使用方法
 
 ### macOS
 
-* 从[官网](https://www.axure.com/)下载安装最新版的 Axure RP 9 并安装
+* 从[官网](https://axure.cachefly.net/versions/9-0/AxureRP-Setup-3754.dmg)下载安装最新版的 Axure RP 9 并安装
 * 先打开一次 Axure，再关掉
 * 点击下载对应版本的汉化包 [Axure_CN_9.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_9.zip)
 * 解压得到「lang」文件夹，按 ⌘+C 拷贝
@@ -76,13 +74,13 @@
 
 ### Windows
 
-* 从[官网](https://www.axure.com/)下载安装最新版的 Axure RP 9 并安装
+* 从[官网](https://axure.cachefly.net/versions/9-0/AxureRP-Setup-3754.exe)下载安装最新版的 Axure RP 9 并安装
 * 先打开一次 Axure，再关掉
 * 点击下载对应版本的汉化包 [Axure_CN_9.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_9.zip)
 * 解压得到「lang」文件夹，按 Ctrl+C 复制
 * 进入 Axure 安装目录
-  * ``c://Program Files/Axure/Axure RP 9.0/``（64位系统）
-  * ``c://Program Files (x86)/Axure/Axure RP 9.0/``（32位系统）
+  * ``C:\Program Files (x86)\Axure\Axure RP 9\``
+* 注意：RP 9 Windows 版为 32 位程序，32/64 位系统均安装在 x86 目录
 * 按 Ctrl+V 将「lang」文件夹粘贴到当前文件夹
 
 ## 作者
