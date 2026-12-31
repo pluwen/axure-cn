@@ -1,0 +1,63 @@
+name: Build Language Packs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Axure 9/**'
+      - 'Axure 10/**'
+      - 'Axure 11/**'
+      - '.github/workflows/release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Package language packs
+        run: |
+          mkdir -p dist
+          for v in 9 10 11; do
+            dir="Axure $v"
+            mkdir -p "pack/${dir}/lang"
+            cp "${dir}/lang/default" "pack/${dir}/lang/default"
+            (cd "pack/${dir}" && zip -r -X "${GITHUB_WORKSPACE}/dist/Axure_CN_${v}.zip" lang)
+          done
+          ls -lh dist/
+
+      - name: Upload to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
+          SHA_SHORT=${GITHUB_SHA::7}
+          NOTES=$(cat <<EOF
+          ## 下载
+
+          | 版本 | 汉化包 |
+          | --- | --- |
+          | Axure RP 11 | [Axure_CN_11.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_11.zip) |
+          | Axure RP 10 | [Axure_CN_10.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_10.zip) |
+          | Axure RP 9 | [Axure_CN_9.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_9.zip) |
+
+          ## 使用方法
+
+          解压后得到「lang」文件夹，将其拷贝到 Axure 安装目录即可，详见 [README](https://github.com/pluwen/axure-cn#readme)。
+
+          ---
+          构建时间：${DATE}，提交：${SHA_SHORT}
+          EOF
+          )
+          if gh release view latest >/dev/null 2>&1; then
+            gh release upload latest dist/*.zip --clobber
+            gh release edit latest --title "Axure RP 中文语言包" --notes "$NOTES"
+          else
+            gh release create latest dist/*.zip --title "Axure RP 中文语言包" --notes "$NOTES" --latest
+          fi

@@ -2,6 +2,16 @@
 
 基于前人的翻译，新增并改进已有词条的翻译，支持 Axure RP 11、10、9，不定期更新。
 
+## 下载
+
+| 版本 | 汉化包 |
+| --- | --- |
+| Axure RP 11 | [Axure_CN_11.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_11.zip) |
+| Axure RP 10 | [Axure_CN_10.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_10.zip) |
+| Axure RP 9 | [Axure_CN_9.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_9.zip) |
+
+> 汉化包由 CI 自动构建，`main` 分支的翻译更新后会自动发布到 [Releases](https://github.com/pluwen/axure-cn/releases)，上面的链接始终指向最新版本。
+
 ## Axure 11 汉化包使用方法
 
 ![Axure RP 11 SnapShot](https://raw.githubusercontent.com/pluwen/axure-cn/main/snapshot/axure11.png)
@@ -10,8 +20,8 @@
 
 * 从[官网](https://axure.cachefly.net/AxureRP-Setup.dmg)下载安装最新版的 Axure RP 11 并安装
 * 先打开一次 Axure，再关掉
-* 点击[下载语言包](https://github.com/pluwen/axure-cn/archive/master.zip)到电脑
-* 解压后，按 ⌘+C 拷贝「Axure 11」中的「lang」文件夹
+* 点击下载对应版本的汉化包 [Axure_CN_11.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_11.zip)
+* 解压得到「lang」文件夹，按 ⌘+C 拷贝
 * 到「应用程序」文件夹，右击「Axure RP 11」，选择「显示包内容」
 * 依次打开「Contents」、「MacOS」
 * 按 ⌘+V 将「lang」文件夹粘贴到当前文件夹
@@ -21,8 +31,8 @@
 
 * 从[官网](https://axure.cachefly.net/AxureRP-Setup.exe)下载安装最新版的 Axure RP 11 并安装
 * 先打开一次 Axure，再关掉
-* 点击[下载语言包](https://github.com/pluwen/axure-cn/archive/master.zip)到电脑
-* 解压后，按 Ctrl+C 复制「Axure 11」中的「lang」文件夹
+* 点击下载对应版本的汉化包 [Axure_CN_11.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_11.zip)
+* 解压得到「lang」文件夹，按 Ctrl+C 复制
 * 进入 Axure 安装目录
   * ``c://Program Files/Axure/Axure RP 11/``（64位系统）
   * ``c://Program Files (x86)/Axure/Axure RP 11/``（32位系统）
@@ -34,8 +44,8 @@
 
 * 从[官网](https://axure.cachefly.net/AxureRP-Setup.dmg)下载安装最新版的 Axure RP 10 并安装
 * 先打开一次 Axure，再关掉
-* 点击[下载语言包](https://github.com/pluwen/axure-cn/archive/master.zip)到电脑
-* 解压后，按 ⌘+C 拷贝「Axure 10」中的「lang」文件夹
+* 点击下载对应版本的汉化包 [Axure_CN_10.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_10.zip)
+* 解压得到「lang」文件夹，按 ⌘+C 拷贝
 * 到「应用程序」文件夹，右击「Axure RP 10」，选择「显示包内容」
 * 依次打开「Contents」、「MacOS」
 * 按 ⌘+V 将「lang」文件夹粘贴到当前文件夹
@@ -45,8 +55,8 @@
 
 * 从[官网](https://axure.cachefly.net/AxureRP-Setup.exe)下载安装最新版的 Axure RP 10 并安装
 * 先打开一次 Axure，再关掉
-* 点击[下载语言包](https://github.com/pluwen/axure-cn/archive/master.zip)到电脑
-* 解压后，按 Ctrl+C 复制「Axure 10」中的「lang」文件夹
+* 点击下载对应版本的汉化包 [Axure_CN_10.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_10.zip)
+* 解压得到「lang」文件夹，按 Ctrl+C 复制
 * 进入 Axure 安装目录
   * ``c://Program Files/Axure/Axure RP 10/``（64位系统）
   * ``c://Program Files (x86)/Axure/Axure RP 10/``（32位系统）
@@ -58,8 +68,8 @@
 
 * 从[官网](https://www.axure.com/)下载安装最新版的 Axure RP 9 并安装
 * 先打开一次 Axure，再关掉
-* 点击[下载语言包](https://github.com/pluwen/axure-cn/archive/master.zip)到电脑
-* 解压后，按 ⌘+C 拷贝「Axure 9」中的「lang」文件夹
+* 点击下载对应版本的汉化包 [Axure_CN_9.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_9.zip)
+* 解压得到「lang」文件夹，按 ⌘+C 拷贝
 * 到「应用程序」文件夹，右击「Axure RP 9」，选择「显示包内容」
 * 依次打开「Contents」、「Resources」
 * 按 ⌘+V 将「lang」文件夹粘贴到当前文件夹
@@ -68,8 +78,8 @@
 
 * 从[官网](https://www.axure.com/)下载安装最新版的 Axure RP 9 并安装
 * 先打开一次 Axure，再关掉
-* 点击[下载语言包](https://github.com/pluwen/axure-cn/archive/master.zip)到电脑
-* 解压后，按 Ctrl+C 复制「Axure 9」中的「lang」文件夹
+* 点击下载对应版本的汉化包 [Axure_CN_9.zip](https://github.com/pluwen/axure-cn/releases/latest/download/Axure_CN_9.zip)
+* 解压得到「lang」文件夹，按 Ctrl+C 复制
 * 进入 Axure 安装目录
   * ``c://Program Files/Axure/Axure RP 9.0/``（64位系统）
   * ``c://Program Files (x86)/Axure/Axure RP 9.0/``（32位系统）
